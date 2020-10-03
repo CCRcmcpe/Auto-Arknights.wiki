@@ -69,11 +69,11 @@ Nox|127.0.0.1:62001
 
 ### 说明
 
-#### 根
+* 根
 
 `ForcedSuspend`: 参见[后续操作文档](../wiki/后续操作)
 
-#### `Remote`
+* `Remote`
 
 值标识符|说明
 -|-
@@ -81,6 +81,6 @@ Nox|127.0.0.1:62001
 `Address`|远端的ADB地址
 `ShutdownCommand`|参见[后续操作文档](../wiki/后续操作)
 
-#### `Log::Level`
+* `Log`
 
-一共有 `None`, `Debug`, `Info`, `Warning`, `Error` 五个可选的值。具体我懒得说。
+`Level`: 一共有 `None`, `Debug`, `Info`, `Warning`, `Error` 五个可选的值。具体待补充。

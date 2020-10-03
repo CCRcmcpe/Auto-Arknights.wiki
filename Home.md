@@ -1,1 +1,1 @@
-Welcome to the Auto-Arknights wiki!
+辣鸡Github不支持改Home的名字。这里是Wiki的真正的主页：[链接](https://github.com/CCRcmcpe/Auto-Arknights/wiki/%E4%B8%BB%E9%A1%B5)

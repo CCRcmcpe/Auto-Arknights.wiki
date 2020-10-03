@@ -71,7 +71,7 @@ Nox|127.0.0.1:62001
 
 #### 根
 
-`ForcedSuspend`: 参见[后续操作文档](https://github.com/CCRcmcpe/Auto-Arknights/wiki/%E5%90%8E%E7%BB%AD%E6%93%8D%E4%BD%9C)
+`ForcedSuspend`: 参见[后续操作文档](../Auto-Arknights/wiki/后续操作)
 
 #### `Remote`
 
@@ -79,7 +79,7 @@ Nox|127.0.0.1:62001
 -|-
 `AdbExecutable`|ADB的可执行文件路径
 `Address`|远端的ADB地址
-`ShutdownCommand`|参见[后续操作文档](https://github.com/CCRcmcpe/Auto-Arknights/wiki/%E5%90%8E%E7%BB%AD%E6%93%8D%E4%BD%9C)
+`ShutdownCommand`|参见[后续操作文档](../Auto-Arknights/wiki/后续操作)
 
 #### `Log::Level`
 

@@ -71,7 +71,7 @@ Nox|127.0.0.1:62001
 
 #### 根
 
-`ForcedSuspend`: 参见[后续操作文档](../后续操作)
+`ForcedSuspend`: 参见[后续操作文档](../wiki/后续操作)
 
 #### `Remote`
 
@@ -79,7 +79,7 @@ Nox|127.0.0.1:62001
 -|-
 `AdbExecutable`|ADB的可执行文件路径
 `Address`|远端的ADB地址
-`ShutdownCommand`|参见[后续操作文档](../后续操作)
+`ShutdownCommand`|参见[后续操作文档](../wiki/后续操作)
 
 #### `Log::Level`
 

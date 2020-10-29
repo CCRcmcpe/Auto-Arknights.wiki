@@ -51,14 +51,14 @@ Nox|127.0.0.1:62001
 
 ## 配置文件
 
-这里有一份完整的配置文件示例。
+这是一份完整的配置文件示例。
 
 ```json
 {
   "Remote": {
     "AdbExecutable": "adb/adb.exe",
     "Address": "127.0.0.1:7555",
-    "ShutdownCommand": "C:\\Progra~2\\MuMu\\emulator\\nemu\\Hypervisor\\NemuManage.exe controlvm myandrovm_vbox86 poweroff & taskkill /im NemuPlayer.exe"
+    "ShutdownCommand": "C:/Progra~2/MuMu/emulator/nemu/Hypervisor/NemuManage.exe controlvm myandrovm_vbox86 poweroff & taskkill /im NemuPlayer.exe"
   },
   "Log": {
     "Level": "Info"

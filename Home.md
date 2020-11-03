@@ -58,7 +58,7 @@ Nox|127.0.0.1:62001
   "Remote": {
     "AdbExecutable": "adb/adb.exe",
     "Address": "127.0.0.1:7555",
-    "ShutdownCommand": "C:/Progra~2/MuMu/emulator/nemu/Hypervisor/NemuManage.exe controlvm myandrovm_vbox86 poweroff & taskkill /im NemuPlayer.exe"
+    "ShutdownCommand": "C:/Progra~2/MuMu/emulator/nemu/Hypervisor/NemuManage.exe controlvm myandrovm_vbox86 poweroff & taskkill /f /im NemuPlayer.exe"
   },
   "Log": {
     "Level": "Info"

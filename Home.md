@@ -61,13 +61,13 @@ Nox|127.0.0.1:62001
 
 ### 说明
 
-`ForcedSuspend`: 参见[后续动作文档](../wiki/后续动作)
+`ForcedSuspend`: 参见[后续动作文档](Post-Actions.md)
 
 #### `Remote`
 
 - `AdbExecutable`：ADB 的可执行文件路径
 - `Serial`：远端的 ADB 序列号
-- `ShutdownCommand`：参见[后续动作文档](../wiki/后续动作)
+- `ShutdownCommand`：参见[后续动作文档](Post-Actions.md)
 
 #### `Log`
 
